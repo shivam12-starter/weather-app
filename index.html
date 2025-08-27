@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  </head>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <div class="content">
+      <div id="main">
+        <h1>Weather App</h1>
+        <div id="search">
+          <input
+            type="search"
+            placeholder="Enter City Name"
+            id="city"
+            class="input"
+          />
+          <input
+            type="type"
+            placeholder="Enter Country Name"
+            id="country"
+            class="input"
+          />
+          <button id="go" class="btn">GO</button>
+        </div>
+        <div id="weather" class="data">
+          <div class="data">
+            <img id="map"
+              src="https://cdn-icons-png.flaticon.com/512/6198/6198743.png"
+              alt="-"
+              height="100px"
+              width="100px"
+            />
+            <span id="icon">Sunny</span>
+          </div>
+          <div  class="data">
+            <span>
+              <img 
+                src="https://cdn-icons-png.flaticon.com/512/219/219816.png"
+                alt=""
+                width="90px"
+                height="100px"
+              />
+            </span>
+            <span id="humidity">45%</span>
+          </div>
+          <div class="data">
+            <span>
+              <img 
+                src="https://www.freeiconspng.com/thumbs/location-icon-png/location-map-pins-png-3.png"
+                alt=""
+                width="90px"
+                height="100px"
+              />
+            </span>
+            <span id="place">Delhi</span>
+          </div>
+          <div class="data">
+            <span>
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/172/172922.png"
+                alt=""
+                width="90px"
+                height="100px"
+              />
+            </span>
+            <span id="wind">45km/h</span>
+          </div>
+          <div class="data">
+            <span>
+              <img
+                src="https://www.iconpacks.net/icons/2/free-thermometer-icon-1829-thumb.png"
+                alt=""
+                width="100px"
+                height="100px"
+              />
+            </span>
+            <span id="temp">45°C</span>
+          </div>
+          <div class="data">
+            <span>
+              <img
+                src="air-quality-index-aqi-line-600nw-2238074531-removebg-preview.png"
+                alt=""
+                height="100px"
+                width="80px"
+              />
+            </span>
+            <span id="aqi">45µg/m³</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

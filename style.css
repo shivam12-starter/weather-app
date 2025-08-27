@@ -1,0 +1,100 @@
+body{
+    background-color: black;
+    color: black;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    font-size: 1.2em;
+    background-image: url('https://cdn.pixabay.com/photo/2018/01/14/23/12/nature-3082832_1280.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+}
+.icon{
+    height: 50px;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#main{
+    background-color: rgb(255, 250, 245);
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    height: 89vh;
+    width: 60vw;  
+    opacity: 80%;
+      
+}
+h1{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    width: 100%;
+    padding: 20px;
+    position: relative;
+    right: 20px;
+    box-shadow: inset 0 0 10px rgba(247, 240, 240, 0.967);
+    background: linear-gradient(to right, #000428, #004e92);
+}
+.input{
+    background-color: rgb(252, 251, 248);
+    padding: 8px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px rgba(247, 240, 240, 0.967);
+    font-size: smaller;
+    cursor: text;
+    width: 20vw;
+}
+
+button{
+    background-color: rgb(234, 233, 227);
+    padding: 8px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px rgba(247, 240, 240, 0.967);
+    font-size: smaller;
+    cursor: pointer;
+    width: 10vw;
+}
+button:hover{
+    transform: scale(1.01);
+    border: 2px solid blue;
+    box-shadow: 0 0 10px blue;
+}
+#weather{
+    background-color: #1e1d00f6;
+    padding: 8px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px rgba(247, 240, 240, 0.967);
+    font-weight: bolder;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 30px
+}
+.data{
+background-color: rgb(247, 244, 240);
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 1.2em;
+    box-shadow: inset 0 0 10px rgba(13, 0, 0, 0.967);
+
+}
+.data:hover {
+    transform: scale(1.05);
+    transition: 0.2s ease-in-out;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+@media (max-width: 768px) {
+    #weather {
+        grid-template-columns: 1fr; 
+    }
+    .input, button {
+        width: 80%; 
+        margin-top: 10px;
+    }
+}
